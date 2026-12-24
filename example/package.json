@@ -5,29 +5,29 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
+    "ios:clear-prebuild-caches": "rm -rf $HOME/Library/Caches/ReactNative",
     "start": "react-native start",
     "build:android": "react-native build-android --extra-params \"--no-daemon --console=plain -PreactNativeArchitectures=arm64-v8a\"",
     "build:ios": "react-native build-ios --mode Debug"
   },
   "dependencies": {
-    "@dr.pogodin/react-native-fs": "^2.41.0",
+    "@dr.pogodin/react-native-fs": "^2.42.0",
     "fft.js": "^4.0.4",
-    "react": "19.3.0",
-    "react-native": "0.88.0",
-    "react-native-permissions": "^5.6.3"
+    "react": "19.3.1",
+    "react-native": "0.89.1",
+    "react-native-permissions": "^5.7.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.7",
-    "@babel/runtime": "^7.29.10",
-    "@react-native-community/cli": "20.2.0",
-    "@react-native-community/cli-platform-android": "20.2.0",
-    "@react-native-community/cli-platform-ios": "20.2.0",
-    "@react-native/babel-preset": "0.88.0",
-    "@react-native/metro-config": "0.88.0",
-    "@react-native/typescript-config": "0.88.0",
-    "@types/react": "^19.3.0",
-    "react-native-builder-bob": "^0.43.2",
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
+    "@babel/runtime": "^7.29.20",
+    "@react-native-community/cli": "21.1.2",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/community-cli-plugin": "0.89.1",
+    "@react-native/metro-config": "0.89.1",
+    "@react-native/typescript-config": "0.89.1",
+    "@types/react": "^19.3.4",
+    "react-native-builder-bob": "^0.44.2",
     "react-native-monorepo-config": "^0.4.0"
   },
   "engines": {

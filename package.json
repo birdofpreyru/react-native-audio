@@ -1,6 +1,6 @@
 {
   "name": "@dr.pogodin/react-native-audio",
-  "version": "1.20.2",
+  "version": "1.21.0",
   "description": "React Native: access to the audio input stream",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
@@ -41,10 +41,16 @@
   "bugs": {
     "url": "https://github.com/birdofpreyru/react-native-audio/issues"
   },
-  "funding": {
-    "type": "github",
-    "url": "https://github.com/sponsors/birdofpreyru"
-  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/birdofpreyru"
+    },
+    {
+      "type": "individual",
+      "url": "https://dr.pogodin.studio/__api__/pay/react-native-audio-financial-contribution"
+    }
+  ],
   "homepage": "https://dr.pogodin.studio/docs/react-native-audio",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
@@ -52,20 +58,20 @@
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^10.0.1",
-    "@react-native/babel-preset": "0.88.0",
-    "@react-native/eslint-config": "^0.88.0",
-    "@types/react": "^19.3.0",
+    "@eslint/js": "^9.39.5",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/eslint-config": "^0.89.1",
+    "@types/react": "^19.3.4",
     "del-cli": "^8.0.1",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-ft-flow": "^3.0.11",
     "eslint-plugin-prettier": "^5.5.7",
-    "prettier": "^3.9.10",
-    "react": "19.3.0",
-    "react-native": "0.88.0",
-    "react-native-builder-bob": "^0.43.2",
-    "react-native-permissions": "^5.6.3",
+    "prettier": "^3.10.3",
+    "react": "19.3.1",
+    "react-native": "0.89.1",
+    "react-native-builder-bob": "^0.44.2",
+    "react-native-permissions": "^5.7.1",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
@@ -76,7 +82,7 @@
   "workspaces": [
     "example"
   ],
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "react-native-builder-bob": {
     "source": "src",
     "output": "lib",
@@ -96,7 +102,7 @@
     ]
   },
   "dependencies": {
-    "@dr.pogodin/js-utils": "^0.2.0"
+    "@dr.pogodin/js-utils": "^0.2.1"
   },
   "codegenConfig": {
     "name": "ReactNativeAudioSpec",
@@ -112,6 +118,6 @@
     "tools": [
       "eslint"
     ],
-    "version": "0.63.1"
+    "version": "0.65.0"
   }
 }
