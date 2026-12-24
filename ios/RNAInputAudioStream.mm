@@ -23,7 +23,10 @@ void HandleInputBuffer(void *inUserData,
   RNAInputAudioStream *stream = (__bridge RNAInputAudioStream*)inUserData;
   ++stream->_lastChunkId;
   if (!stream.muted) {
-    stream->_lastChunk = [NSMutableData dataWithBytes:inBuffer->mAudioData length:inBuffer->mAudioDataByteSize];
+    stream->_lastChunk = [RCTArrayBuffer
+                          arrayBufferWithCopiedBytes:inBuffer->mAudioData
+                          length:inBuffer->mAudioDataByteSize];
+
     stream->onChunk(stream->_lastChunkId);
   }
   [stream handleStatus:AudioQueueEnqueueBuffer(inAQ, inBuffer, 0, NULL)];

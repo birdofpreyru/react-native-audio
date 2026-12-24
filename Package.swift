@@ -45,7 +45,10 @@ let package = Package(
       linkerSettings: [
         .linkedFramework("AudioToolbox"),
         .linkedFramework("AVFAudio"),
-      ]
+        .linkedFramework("CoreGraphics"),
+        .linkedFramework("Foundation"),
+        .linkedFramework("UIKit"),
+      ],
     ),
   ],
   cxxLanguageStandard: .cxx20

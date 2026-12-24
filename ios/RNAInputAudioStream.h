@@ -1,4 +1,5 @@
 #import <AVFAudio/AVFAudio.h>
+#import <React/RCTArrayBuffer.h>
 
 #import "RNAudioException.h"
 
@@ -30,7 +31,7 @@ typedef void (^OnChunk)(int chunkId);
 
 @interface RNAInputAudioStream : NSObject
 
-@property NSMutableData* lastChunk;
+@property RCTArrayBuffer* lastChunk;
 @property int lastChunkId;
 @property BOOL muted;
 
